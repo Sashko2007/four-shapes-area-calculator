@@ -5,6 +5,7 @@
     android:orientation="vertical"
     android:padding="20dp">
 
+    <!-- Circle -->
     <EditText
         android:id="@+id/inputRadius"
         android:layout_width="match_parent"
@@ -19,6 +20,7 @@
         android:text="Обчислити площу кола"
         android:layout_marginTop="16dp" />
 
+    <!-- Square -->
     <EditText
         android:id="@+id/inputSquare"
         android:layout_width="match_parent"
@@ -34,7 +36,31 @@
         android:text="Обчислити площу квадрата"
         android:layout_marginTop="10dp" />
 
+    <!-- Rectangle -->
+    <EditText
+        android:id="@+id/inputRectA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введіть сторону A прямокутника"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="20dp" />
 
+    <EditText
+        android:id="@+id/inputRectB"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введіть сторону B прямокутника"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btnRectangle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Обчислити площу прямокутника"
+        android:layout_marginTop="10dp" />
+
+    <!-- Output -->
     <TextView
         android:id="@+id/output"
         android:layout_width="match_parent"
