@@ -19,6 +19,22 @@
         android:text="Обчислити площу кола"
         android:layout_marginTop="16dp" />
 
+    <EditText
+        android:id="@+id/inputSquare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введіть сторону квадрата"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btnSquare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Обчислити площу квадрата"
+        android:layout_marginTop="10dp" />
+
+
     <TextView
         android:id="@+id/output"
         android:layout_width="match_parent"
