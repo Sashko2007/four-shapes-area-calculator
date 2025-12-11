@@ -17,6 +17,22 @@ class MainActivity : AppCompatActivity() {
         val btnCircle = findViewById<Button>(R.id.btnCircle)
         val output = findViewById<TextView>(R.id.output)
 
+        val inputSquare = findViewById<EditText>(R.id.inputSquare)
+        val btnSquare = findViewById<Button>(R.id.btnSquare)
+
+        btnSquare.setOnClickListener {
+            val side = inputSquare.text.toString().toDoubleOrNull()
+
+            if (side == null) {
+                output.text = "Помилка: введіть сторону квадрата!"
+                return@setOnClickListener
+            }
+
+            val area = side * side
+            output.text = "Площа квадрата: $area"
+        }
+
+
         btnCircle.setOnClickListener {
             val r = inputRadius.text.toString().toDoubleOrNull()
 
