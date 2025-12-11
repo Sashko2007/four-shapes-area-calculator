@@ -17,6 +17,23 @@ class MainActivity : AppCompatActivity() {
         val btnCircle = findViewById<Button>(R.id.btnCircle)
         val output = findViewById<TextView>(R.id.output)
 
+        val inputRectA = findViewById<EditText>(R.id.inputRectA)
+        val inputRectB = findViewById<EditText>(R.id.inputRectB)
+        val btnRectangle = findViewById<Button>(R.id.btnRectangle)
+
+        btnRectangle.setOnClickListener {
+            val a = inputRectA.text.toString().toDoubleOrNull()
+            val b = inputRectB.text.toString().toDoubleOrNull()
+
+            if (a == null || b == null) {
+                output.text = "Помилка: введіть обидві сторони прямокутника!"
+                return@setOnClickListener
+            }
+
+            val area = a * b
+            output.text = "Площа прямокутника: $area"
+        }
+
         btnCircle.setOnClickListener {
             val r = inputRadius.text.toString().toDoubleOrNull()
 
